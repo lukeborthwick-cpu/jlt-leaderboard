@@ -1,0 +1,34 @@
+[
+  {
+    "previousRank": null,
+    "currentRank": 1,
+    "player": "Ben Raglione",
+    "events": 1,
+    "points": 25,
+    "behindLeader": 0
+  },
+  {
+    "previousRank": null,
+    "currentRank": 2,
+    "player": "Pip Wells",
+    "events": 1,
+    "points": 16.5,
+    "behindLeader": -8.5
+  },
+  {
+    "previousRank": null,
+    "currentRank": 2,
+    "player": "Trent Thomas",
+    "events": 1,
+    "points": 16.5,
+    "behindLeader": -8.5
+  },
+  {
+    "previousRank": null,
+    "currentRank": 4,
+    "player": "Mitch Lewis",
+    "events": 1,
+    "points": 12,
+    "behindLeader": -13
+  }
+]
